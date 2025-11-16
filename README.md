@@ -1,19 +1,19 @@
-# Track 3: AI in Software Engineering
+# Codecker
 
-Theme: Make code generation smarter, cleaner, and production-ready.
+In today's rapidly evolving AI landscape, developers increasingly rely on AI tools like GitHub Copilot and ChatGPT to generate code. However, a critical question emerged: How do we ensure AI-generated code meets production-ready standards while adhering to company-specific guidelines?
 
-Overview:
-LLMs can generate code for simple tasks, but complex, production-ready code often fails to meet software engineering standards. This track challenges teams to assess and improve generated code quality.
+I was inspired by observing the disconnect between "code that works" and "code that's ready for real-world deployment." Many AI-generated solutions lack proper error handling, security measures, comprehensive testing, and, most critically, fail to follow the specific coding standards that organizations require. Whether it's NASA's rules for safety-critical systems, Google's style guides, or custom enterprise standards, companies have invested decades in developing guidelines that ensure code quality, maintainability, and safety.
 
-Focus Areas:
+The real-world problem: Every company has unique coding standards, but AI models trained on general internet data cannot inherently follow these proprietary guidelines. A developer at NASA needs different code than a startup building a social media app, yet generic LLMs produce generic code.
+This project was born from recognizing that production-ready code must align with organizational standards. I envisioned a system where:
 
-    Review existing AI tools and approaches to avoid reinventing the wheel
-    Build a software evaluator agent to assess generated code
-    Check for modularity, maintainability, and adherence to best practices
-    Score or benchmark LLM-generated code for production readiness
+- Companies can upload their own coding guidelines (MISRA C, custom security policies, etc.)
 
-Inspiration:
-Anyone can generate code. Engineers craft systems that last.
+- AI-generated code is automatically evaluated against these specific standards
+
+- The system iteratively refines code to meet company requirements, not just generic best practices
+
+- Every line of generated code is traceable to compliance with uploaded guidelines
 
 
 Step 1: Create Virtual Environment
@@ -44,9 +44,9 @@ If the website doesn't load, you can just do:python3 hackathon.py  as well
 
 ## External APIs and Services
 
-### Groq API
+### OpenAi API
 - **Purpose**: Large Language Model for code generation
-- **URL**: https://groq.com
+- **URL**: https://platform.openai.com/api-keys
 - **License**: Commercial API service
 - **Usage**: Code generation via llama-3.3-70b-versatile model
 
